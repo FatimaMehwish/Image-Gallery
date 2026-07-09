@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #A69180;
+}
+header{
+    background-color: #AC8A69;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+header h2{
+    color: #fff;
+}
+
+header nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+}
+.menuButton{
+    font-size: 18px;
+    margin: 0 20px;
+    display: none;
+    color: #ffff;
+}
+@media screen and (max-width:900px) {
+
+    #MenuList{
+        height: auto;
+        display: none;
+    }
+    nav{
+        position: relative;
+    }
+    .itemLinks{
+    position: absolute;
+    top: 80%;
+    right: 0;
+    background-color: #875D37;
+    min-width: 250px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    padding:10px 0;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+    nav ul li a {
+     color: white;
+     padding: 12px 20px;
+    }
+    nav ul{
+     text-align: left;
+    }
+    .menuButton{
+        display: block;
+    }
+}

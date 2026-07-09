@@ -1,0 +1,25 @@
+#Contact{
+    background-color: #94785C;
+    padding: 10px;
+    margin-top: 20px;
+}
+.contactlinks{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    font-size: 20px;
+    color: aliceblue;
+}
+#Contact h2{
+    font-size: 28px;
+    text-align: center;
+    color: aliceblue;
+}
+@media screen and (max-width:900px) {
+    #Contact{
+        padding: 0;
+    }
+    #Contact p{
+        font-size: 18px;
+    }
+}
